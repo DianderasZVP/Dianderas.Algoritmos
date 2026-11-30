@@ -1,25 +1,41 @@
 :root {
-  --primary-color: #2563EB;
-  --support-color: #7DD3FC;
-  --cover-fallback: #123B5D;
-  --bg-body: #f4f6f8;
-  --card-bg: #ffffff;
-  --text-dark: #000000;
-  --text-muted: #000000;
-  --border-line: #D8EAF5;
+  --color-fondo: #F8F9FA;
+  --color-superficie: #FFFFFF;
+  --color-texto-principal: #1A1A1A;
+  --color-texto-secundario: #4A4A4A;
+  --color-acento: #003366;
+  --color-borde: #E0E0E0;
+  --fuente-titulos: 'Playfair Display', serif;
+  --fuente-cuerpo: 'Inter', sans-serif;
+
+  --primary-color: var(--color-acento);
+  --support-color: var(--color-borde);
+  --cover-fallback: var(--color-acento);
+  --bg-body: var(--color-fondo);
+  --card-bg: var(--color-superficie);
+  --text-dark: var(--color-texto-principal);
+  --text-muted: var(--color-texto-secundario);
+  --border-line: var(--color-borde);
 }
 
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-family: var(--fuente-cuerpo);
 }
 
 body {
   background-color: var(--bg-body);
   color: var(--text-dark);
   line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--fuente-titulos);
 }
 
 .container {
@@ -182,7 +198,7 @@ h2 {
 .week-button {
   padding: 7px 12px;
   color: var(--text-dark);
-  background: #ffffff;
+  background: var(--card-bg);
   border: 1px solid var(--primary-color);
   border-radius: 4px;
   font: inherit;
@@ -202,7 +218,7 @@ h2 {
 .infografia-card:focus-visible,
 .image-dialog-close:focus-visible,
 .actividad-download:focus-visible {
-  outline: 3px solid var(--support-color);
+  outline: 3px solid var(--primary-color);
   outline-offset: 2px;
 }
 
@@ -213,7 +229,7 @@ h2 {
 .actividad-card {
   margin-bottom: 20px;
   padding: 14px;
-  background: #ffffff;
+  background: var(--card-bg);
   border: 1px solid var(--border-line);
   border-radius: 6px;
 }
