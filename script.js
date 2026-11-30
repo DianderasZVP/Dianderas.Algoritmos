@@ -393,6 +393,86 @@ const infografiasPorSemana = {
 				'infografias/UNIDAD_4/Semana_13/1.20_alumnosDesaprobados.png'
 			]
 		}
+	],
+	semana_14: [
+		{
+			titulo: 'Actividad 1',
+			imagenes: [
+				'infografias/UNIDAD_4/Semana_14/1.1 Registrar producto.png',
+				'infografias/UNIDAD_4/Semana_14/1.2 Insertar producto.png',
+				'infografias/UNIDAD_4/Semana_14/1.3 Buscar producto por código.png',
+				'infografias/UNIDAD_4/Semana_14/1.4 Actualizar producto.png',
+				'infografias/UNIDAD_4/Semana_14/1.5 Eliminar producto.png',
+				'infografias/UNIDAD_4/Semana_14/1.6 Recorrido inorden.png',
+				'infografias/UNIDAD_4/Semana_14/1.7 Recorrido preorden.png',
+				'infografias/UNIDAD_4/Semana_14/1.8 Recorrido postorden.png',
+				'infografias/UNIDAD_4/Semana_14/1.9 Obtener mínimo.png',
+				'infografias/UNIDAD_4/Semana_14/1.10 Obtener máximo.png',
+				'infografias/UNIDAD_4/Semana_14/1.11 Reporte ordenado por código.png',
+				'infografias/UNIDAD_4/Semana_14/1.12 Productos con stock bajo.png',
+				'infografias/UNIDAD_4/Semana_14/1.13 Valor total del inventario.png',
+				'infografias/UNIDAD_4/Semana_14/1.14 Insertar producto.png',
+				'infografias/UNIDAD_4/Semana_14/1.15 Buscar producto por código.png',
+				'infografias/UNIDAD_4/Semana_14/1.16 Eliminar producto.png',
+				'infografias/UNIDAD_4/Semana_14/1.17 Recorrido inorden.png',
+				'infografias/UNIDAD_4/Semana_14/1.18 Recorrido preorden.png',
+				'infografias/UNIDAD_4/Semana_14/1.19 Recorrido postorden.png',
+				'infografias/UNIDAD_4/Semana_14/1.20 Obtener mínimo.png',
+				'infografias/UNIDAD_4/Semana_14/1.21 Obtener máximo.png'
+			]
+		},
+		{
+			titulo: 'Actividad 2',
+			imagenes: [
+				'infografias/UNIDAD_4/Semana_14/2.1 Registrar estudiante.png',
+				'infografias/UNIDAD_4/Semana_14/2.2 Insertar estudiante.png',
+				'infografias/UNIDAD_4/Semana_14/2.3 Buscar estudiante por código.png',
+				'infografias/UNIDAD_4/Semana_14/2.4 Buscar estudiante por DNI.png',
+				'infografias/UNIDAD_4/Semana_14/2.5 Actualizar estudiante.png',
+				'infografias/UNIDAD_4/Semana_14/2.6 Eliminar estudiante por código.png',
+				'infografias/UNIDAD_4/Semana_14/2.7 Recorrido inorden.png',
+				'infografias/UNIDAD_4/Semana_14/2.8 Recorrido preorden.png',
+				'infografias/UNIDAD_4/Semana_14/2.9 Recorrido postorden.png',
+				'infografias/UNIDAD_4/Semana_14/2.10 Mostrar estudiantes ordenados.png',
+				'infografias/UNIDAD_4/Semana_14/2.11 Estudiante con menor código.png',
+				'infografias/UNIDAD_4/Semana_14/2.12 Estudiante con mayor código.png',
+				'infografias/UNIDAD_4/Semana_14/2.13 Registrar calificaciones.png',
+				'infografias/UNIDAD_4/Semana_14/2.14 Calcular promedio académico.png',
+				'infografias/UNIDAD_4/Semana_14/2.15 Estudiantes con promedio inferior.png',
+				'infografias/UNIDAD_4/Semana_14/2.16 Reporte por carrera profesional.png',
+				'infografias/UNIDAD_4/Semana_14/2.17 Reporte por estado académico.png',
+				'infografias/UNIDAD_4/Semana_14/2.18 Cantidad total de estudiantes.png',
+				'infografias/UNIDAD_4/Semana_14/2.19 Cantidad de nodos registrados.png',
+				'infografias/UNIDAD_4/Semana_14/2.20 Altura del árbol.png'
+			]
+		},
+		{
+			titulo: 'Actividad 3',
+			imagenes: [
+				'infografias/UNIDAD_4/Semana_14/3.1 Registrar expediente.png',
+				'infografias/UNIDAD_4/Semana_14/3.2 Insertar expediente.png',
+				'infografias/UNIDAD_4/Semana_14/3.3 Buscar expediente por código.png',
+				'infografias/UNIDAD_4/Semana_14/3.4 Buscar expediente por DNI o RUC.png',
+				'infografias/UNIDAD_4/Semana_14/3.5 Actualizar expediente.png',
+				'infografias/UNIDAD_4/Semana_14/3.6 Eliminar expediente.png',
+				'infografias/UNIDAD_4/Semana_14/3.7 Registrar cambio de estado.png',
+				'infografias/UNIDAD_4/Semana_14/3.8 Recorrido inorden.png',
+				'infografias/UNIDAD_4/Semana_14/3.9 Recorrido preorden.png',
+				'infografias/UNIDAD_4/Semana_14/3.10 Recorrido postorden.png',
+				'infografias/UNIDAD_4/Semana_14/3.11 Mostrar expedientes ordenados.png',
+				'infografias/UNIDAD_4/Semana_14/3.12 Expediente con menor código.png',
+				'infografias/UNIDAD_4/Semana_14/3.13 Expediente con mayor código.png',
+				'infografias/UNIDAD_4/Semana_14/3.14 Buscar por rango de códigos.png',
+				'infografias/UNIDAD_4/Semana_14/3.15 Audiencias próximas.png',
+				'infografias/UNIDAD_4/Semana_14/3.16 Expedientes por estado procesal.png',
+				'infografias/UNIDAD_4/Semana_14/3.17 Expedientes por abogado.png',
+				'infografias/UNIDAD_4/Semana_14/3.18 Cantidad por estado procesal.png',
+				'infografias/UNIDAD_4/Semana_14/3.19 Reporte por tipo de proceso.png',
+				'infografias/UNIDAD_4/Semana_14/3.20 Altura del árbol.png',
+				'infografias/UNIDAD_4/Semana_14/3.21 Cantidad total de expedientes.png',
+				'infografias/UNIDAD_4/Semana_14/3.22 Búsqueda complementaria.png'
+			]
+		}
 	]
 };
 
