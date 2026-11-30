@@ -36,7 +36,7 @@ body {
   height: 280px;
   background-color: var(--cover-fallback);
   /* CAMBIA ESTA URL POR LA RUTA DE TU IMAGEN (ej. url('imagenes/portada.jpg')) */
-  background-image: url('img/portada.jpg');
+  background-image: url('../img/portada.jpg');
   background-size: cover;
   background-position: center;
   position: relative;
