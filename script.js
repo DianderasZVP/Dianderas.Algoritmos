@@ -603,10 +603,18 @@ selectoresSemanas.forEach((selectorSemanas) => {
 		const boton = evento.target.closest('[data-week]');
 		if (!boton) return;
 
+		const galeriaInfografias = selectorSemanas.closest('.unidad-body').querySelector('.infografia-grid');
+		if (boton.getAttribute('aria-pressed') === 'true') {
+			boton.setAttribute('aria-pressed', 'false');
+			galeriaInfografias.replaceChildren();
+			galeriaInfografias.hidden = true;
+			boton.scrollIntoView({ behavior: 'smooth', block: 'center' });
+			return;
+		}
+
 		selectorSemanas.querySelectorAll('[data-week]').forEach((semana) => {
 			semana.setAttribute('aria-pressed', String(semana === boton));
 		});
-		const galeriaInfografias = selectorSemanas.closest('.unidad-body').querySelector('.infografia-grid');
 		mostrarSemana(boton.dataset.week, galeriaInfografias);
 	});
 });
