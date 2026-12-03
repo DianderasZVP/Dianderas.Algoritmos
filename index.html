@@ -10,6 +10,9 @@
   <meta property="og:description" content="Infografías y proyectos académicos de la asignatura Algoritmos.">
   <meta property="og:image" content="assets/img/portada.jpg">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9C%A8%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css">
   <script src="assets/js/script.js" defer></script>
 </head>
@@ -28,9 +31,20 @@
     </div>
   </header>
 
+  <nav class="navbar" aria-label="Navegación principal">
+    <div class="nav-contenedor">
+      <a href="#" class="nav-logo">CM Dianderas</a>
+      <div class="nav-enlaces">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#unidades">Unidades</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </div>
+  </nav>
+
   <main class="container">
     <!-- SOBRE MÍ -->
-    <section class="card">
+    <section class="card" id="sobre-mi">
       <h2>Sobre mí</h2>
       <p>
         Bienvenido a mi portafolio académico. En este espacio se recopilan los trabajos, 
@@ -39,7 +53,7 @@
     </section>
 
     <!-- UNIDADES DE APRENDIZAJE -->
-    <section class="card">
+    <section class="card" id="unidades">
       <h2>Contenido por Unidades</h2>
 
       <details class="unidad-block" data-unit="1">
@@ -84,7 +98,7 @@
     </section>
 
     <!-- CONTACTO -->
-    <section class="card">
+    <section class="card" id="contacto">
       <h2>Contacto</h2>
       <div class="contact-data">
         <p><strong>Teléfono:</strong> <a href="tel:998226307">998226307</a></p>
