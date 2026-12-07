@@ -473,6 +473,124 @@ const infografiasPorSemana = {
 				'Documents/infografias/UNIDAD_4/Semana_14/3.22 Búsqueda complementaria.png'
 			]
 		}
+	],
+	semana_15: [
+		{
+			titulo: 'Actividad 1',
+			imagenes: [
+				'Documents/infografias/UNIDAD_4/Semana_15/P1-A1_registrarCiudad.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P1-A2_buscarCiudad.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P1-A3_modificarCiudad.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P1-A4_eliminarCiudad.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P1-A5_mostrarCiudades.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P1-B1_registrarConexion.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P1-B2_establecerDistancia.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P1-B3_modificarDistancia.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P1-B4_eliminarCarretera.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P1-B5_consultarCiudadesConectadas.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P1-C1_mostrarGrafo.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P1-C2_consultarGrado.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P1-C3_identificarCiudadesAisladas.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P1-C4_existeConexionDirecta.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P1-C5_mostrarConexiones.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P1-C6_recorridoBFS.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P1-C6_recorridoDFS.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P1-D1_consultarRutas.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P1-D2_consultarAlternativas.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P1-D3_calcularDistanciaRuta.png'
+			]
+		}
+	],
+	semana_16: [
+		{
+			titulo: 'Actividad 1',
+			imagenes: [
+				'Documents/infografias/UNIDAD_4/Semana_16/P1-A1_registrarCiudad.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P1-A2_buscarCiudad.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P1-A3_modificarCiudad.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P1-A4_eliminarCiudad.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P1-A5_mostrarCiudades.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P1-B1_registrarConexion.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P1-B2_establecerDistancia.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P1-B3_modificarDistancia.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P1-B4_eliminarCarretera.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P1-B5_consultarCiudadesConectadas.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P1-C1_mostrarGrafo.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P1-C2_consultarGrado.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P1-C3_identificarCiudadesAisladas.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P1-C4_existeConexionDirecta.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P1-C5_mostrarConexiones.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P1-C6_recorridoBFS.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P1-C6_recorridoDFS.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P1-D1_consultarRutas.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P1-D2_consultarAlternativas.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P1-D3_calcularDistanciaRuta.png'
+			]
+		},
+		{
+			titulo: 'Actividad 2',
+			imagenes: [
+				'Documents/infografias/UNIDAD_4/Semana_16/P2-A1 Registrar estudiantes.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P2-A2 Buscar estudiantes.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P2-A3 Modificar estudiantes.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P2-A4 Eliminar estudiantes.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P2-A5 Mostrar listado de estudiantes.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P2-B1 Registrar relaciones.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P2-B2 Eliminar relaciones.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P2-B3 Consultar compañeros de estudio.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P2-B4 Consultar relaciones compartidas.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P2-B5 Evitar relaciones duplicadas.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P2-C1 Calcular grado de cada estudiante.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P2-C2 Hallar mayor cantidad de conexiones.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P2-C3 Identificar estudiantes aislados.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P2-C4 Identificar compañeros en común.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P2-C5 Identificar grupos conectados.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P2-C6 Verificar ruta entre dos estudiantes.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P2-C7 Recorrer con BFS y DFS.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P2-D1 Recomendar por compañeros en común.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P2-D2 Mostrar estudiantes sin conexiones.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P2-D3 Proponer grupos de colaboración.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/P2-D4 Justificar cada recomendación.png'
+			]
+		},
+		{
+			titulo: 'Actividad 3',
+			imagenes: [
+				'Documents/infografias/UNIDAD_4/Semana_16/3.1 Registrar almacenes centrales.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.2 Registrar centros de distribución.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.3 Registrar puntos de venta.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.4 Modificar información de instalaciones.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.5 Buscar instalaciones por código.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.6 Eliminar instalaciones del sistema.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.7 Registrar rutas entre instalaciones.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.8 Establecer sentido de circulación.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.9 Registrar distancias en kilómetros.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.10 Registrar costos de transporte.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.11 Registrar tiempos estimados.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.12 Modificar pesos de conexiones.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.13 Eliminar rutas existentes.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.14 Identificar rutas alternativas.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.15 Implementar matriz de adyacencia.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.16 Implementar lista de adyacencia.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.17 Agregar y eliminar vértices.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.18 Agregar y eliminar aristas.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.19 Consultar conexiones entrantes y salientes.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.20 Calcular grados de entrada y salida.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.21 Identificar instalaciones aisladas.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.22 Recorridos BFS y DFS.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.23 Ruta de menor distancia.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.24 Ruta de menor costo de transporte.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.25 Determinar tiempo estimado de desplazamiento.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.26 Comparar alternativas de distribución.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.27 Identificar destinos inalcanzables.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.28 Analizar conectividad al eliminar ruta.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.29 Mostrar rutas entre instalaciones.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.30 Presentar distancia total de recorridos.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.31 Comparar costos entre alternativas.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.32 Identificar instalaciones estratégicas.png',
+				'Documents/infografias/UNIDAD_4/Semana_16/3.33 Generar reportes de rutas y conexiones.png'
+			]
+		}
 	]
 };
 
@@ -481,11 +599,44 @@ const galeriasInfografias = document.querySelectorAll('.infografia-grid');
 const visorImagen = document.querySelector('.image-dialog');
 const tituloImagen = document.querySelector('#image-dialog-title');
 const imagenAmpliada = document.querySelector('.image-dialog-content');
+const contenedorImagen = document.querySelector('.image-dialog-viewport');
 const enlaceDescargarImagen = document.querySelector('.image-dialog-download');
 const botonAnterior = document.querySelector('.image-dialog-previous');
 const botonSiguiente = document.querySelector('.image-dialog-next');
 let imagenesVisor = [];
 let indiceImagenActual = 0;
+let escalaImagen = 1;
+let desplazamientoX = 0;
+let desplazamientoY = 0;
+let arrastrandoImagen = false;
+let posicionPunteroX = 0;
+let posicionPunteroY = 0;
+
+const botonTema = document.querySelector('#theme-toggle');
+let temaGuardado = null;
+try {
+	temaGuardado = localStorage.getItem('theme');
+} catch (error) {
+	console.error('No se pudo leer la preferencia del tema.', error);
+}
+document.body.classList.toggle('light-mode', temaGuardado === 'light');
+
+function actualizarBotonTema() {
+	const modoClaroActivo = document.body.classList.contains('light-mode');
+	botonTema.setAttribute('aria-pressed', String(modoClaroActivo));
+	botonTema.setAttribute('aria-label', modoClaroActivo ? 'Cambiar a modo oscuro' : 'Cambiar a modo claro');
+}
+
+actualizarBotonTema();
+botonTema.addEventListener('click', () => {
+	const modoClaroActivo = document.body.classList.toggle('light-mode');
+	try {
+		localStorage.setItem('theme', modoClaroActivo ? 'light' : 'dark');
+	} catch (error) {
+		console.error('No se pudo guardar la preferencia del tema.', error);
+	}
+	actualizarBotonTema();
+});
 
 function obtenerNombre(ruta) {
 	const nombreArchivo = (typeof ruta === 'string' ? ruta : ruta.src).split('/').pop();
@@ -502,9 +653,31 @@ function obtenerNombre(ruta) {
 	return nombreLimpio ? nombreLimpio[0].toLocaleUpperCase('es') + nombreLimpio.slice(1) : 'Infografía';
 }
 
+function limitarDesplazamientoImagen() {
+	const maximoX = Math.max(0, (imagenAmpliada.clientWidth * escalaImagen - contenedorImagen.clientWidth) / 2);
+	const maximoY = Math.max(0, (imagenAmpliada.clientHeight * escalaImagen - contenedorImagen.clientHeight) / 2);
+	desplazamientoX = Math.max(-maximoX, Math.min(maximoX, desplazamientoX));
+	desplazamientoY = Math.max(-maximoY, Math.min(maximoY, desplazamientoY));
+}
+
+function actualizarZoomImagen() {
+	contenedorImagen.classList.toggle('is-zoomed', escalaImagen > 1);
+	imagenAmpliada.style.transform = `translate(${desplazamientoX}px, ${desplazamientoY}px) scale(${escalaImagen})`;
+}
+
+function reiniciarZoomImagen() {
+	escalaImagen = 1;
+	desplazamientoX = 0;
+	desplazamientoY = 0;
+	arrastrandoImagen = false;
+	contenedorImagen.classList.remove('is-dragging');
+	actualizarZoomImagen();
+}
+
 function abrirImagen(indice) {
 	indiceImagenActual = (indice + imagenesVisor.length) % imagenesVisor.length;
 	const imagen = imagenesVisor[indiceImagenActual];
+	reiniciarZoomImagen();
 	tituloImagen.textContent = imagen.titulo;
 	imagenAmpliada.src = imagen.src;
 	imagenAmpliada.alt = imagen.titulo;
@@ -519,7 +692,67 @@ function abrirImagen(indice) {
 imagenAmpliada.addEventListener('load', () => {
 	imagenAmpliada.width = imagenAmpliada.naturalWidth;
 	imagenAmpliada.height = imagenAmpliada.naturalHeight;
+	limitarDesplazamientoImagen();
+	actualizarZoomImagen();
 });
+
+contenedorImagen.addEventListener('wheel', (evento) => {
+	evento.preventDefault();
+	if (evento.deltaY === 0) return;
+
+	const escalaAnterior = escalaImagen;
+	const factorZoom = evento.deltaY < 0 ? 1.1 : 1 / 1.1;
+	const nuevaEscala = Math.min(4, Math.max(1, escalaImagen * factorZoom));
+	if (nuevaEscala === escalaAnterior) return;
+
+	const limites = contenedorImagen.getBoundingClientRect();
+	const puntoX = evento.clientX - limites.left - limites.width / 2;
+	const puntoY = evento.clientY - limites.top - limites.height / 2;
+	desplazamientoX = puntoX - ((puntoX - desplazamientoX) / escalaAnterior) * nuevaEscala;
+	desplazamientoY = puntoY - ((puntoY - desplazamientoY) / escalaAnterior) * nuevaEscala;
+	escalaImagen = nuevaEscala;
+
+	if (escalaImagen === 1) {
+		desplazamientoX = 0;
+		desplazamientoY = 0;
+	} else {
+		limitarDesplazamientoImagen();
+	}
+	actualizarZoomImagen();
+}, { passive: false });
+
+contenedorImagen.addEventListener('mousedown', (evento) => {
+	if (evento.button !== 0 || escalaImagen <= 1 || evento.target !== imagenAmpliada) return;
+	evento.preventDefault();
+	arrastrandoImagen = true;
+	posicionPunteroX = evento.clientX;
+	posicionPunteroY = evento.clientY;
+	contenedorImagen.classList.add('is-dragging');
+});
+
+document.addEventListener('mousemove', (evento) => {
+	if (!arrastrandoImagen) return;
+	desplazamientoX += evento.clientX - posicionPunteroX;
+	desplazamientoY += evento.clientY - posicionPunteroY;
+	posicionPunteroX = evento.clientX;
+	posicionPunteroY = evento.clientY;
+	limitarDesplazamientoImagen();
+	actualizarZoomImagen();
+});
+
+function finalizarArrastreImagen() {
+	arrastrandoImagen = false;
+	contenedorImagen.classList.remove('is-dragging');
+}
+
+document.addEventListener('mouseup', finalizarArrastreImagen);
+window.addEventListener('blur', finalizarArrastreImagen);
+window.addEventListener('resize', () => {
+	limitarDesplazamientoImagen();
+	actualizarZoomImagen();
+});
+imagenAmpliada.addEventListener('dragstart', (evento) => evento.preventDefault());
+visorImagen.addEventListener('close', reiniciarZoomImagen);
 
 function mostrarSemana(semana, galeriaInfografias) {
 	galeriaInfografias.replaceChildren();
@@ -667,5 +900,7 @@ window.addEventListener('hashchange', abrirSemanaDesdeHash);
 abrirSemanaDesdeHash();
 
 visorImagen.addEventListener('click', (evento) => {
-	if (evento.target === visorImagen) visorImagen.close();
+	if (evento.target === visorImagen || evento.target === contenedorImagen) {
+		visorImagen.close();
+	}
 });
