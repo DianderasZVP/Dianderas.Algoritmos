@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0d17" />
+  <title>Ordenamiento y búsqueda — Simulador visual</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <nav class="algorithm-nav" aria-label="Algoritmos">
+      <div class="nav-group">
+        <span class="nav-title">ORDENAMIENTO</span>
+        <div class="tab-list" role="group" aria-label="Algoritmos de ordenamiento">
+          <button class="algorithm-tab is-active" type="button" data-algorithm="bubble" aria-pressed="true">Burbuja</button>
+          <button class="algorithm-tab" type="button" data-algorithm="selection" aria-pressed="false">Selección</button>
+        </div>
+      </div>
+      <div class="nav-group">
+        <span class="nav-title">BÚSQUEDA</span>
+        <div class="tab-list" role="group" aria-label="Algoritmos de búsqueda">
+          <button class="algorithm-tab" type="button" data-algorithm="linear" aria-pressed="false">Secuencial</button>
+          <button class="algorithm-tab" type="button" data-algorithm="binary" aria-pressed="false">Binaria</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <section class="toolbar" aria-label="Controles del simulador">
+    <label class="tool-field dataset-field">
+      <span>Datos: Personalizado</span>
+      <input id="array-input" type="text" value="5, 2, 8, 1, 7, 3, 6, 4"
+        aria-label="Números enteros separados por comas" />
+    </label>
+    <button id="edit-button" class="button button-secondary" type="button">Editar</button>
+    <button id="run-button" class="button button-primary" type="button">
+      <span aria-hidden="true">▶</span> Ejecutar Animación
+    </button>
+  </section>
+
+  <main class="workspace">
+    <section class="panel code-panel" aria-labelledby="code-title">
+      <div class="panel-heading">
+        <div>
+          <p class="eyebrow">ALGORITMO</p>
+          <h1 id="code-title">Código simplificado</h1>
+        </div>
+        <span id="code-language" class="language-badge">C</span>
+      </div>
+      <pre class="code-window"><code id="algorithm-code" aria-live="polite"></code></pre>
+      <p id="algorithm-description" class="panel-footnote"></p>
+    </section>
+
+    <section class="panel visual-panel" aria-labelledby="visual-title">
+      <div class="panel-heading visual-heading">
+        <div>
+          <p class="eyebrow">VISUALIZACIÓN</p>
+          <h2 id="visual-title">Arreglo</h2>
+        </div>
+        <span id="step-count" class="step-badge">Listo</span>
+      </div>
+
+      <div id="bars-container" class="bars-container" role="img" aria-label="Visualización de los valores del arreglo"></div>
+
+      <div class="legend" aria-label="Leyenda">
+        <span><i class="legend-dot dot-compare"></i>Comparación</span>
+        <span><i class="legend-dot dot-swap"></i>Intercambio</span>
+        <span><i class="legend-dot dot-fixed"></i>Ordenado / encontrado</span>
+      </div>
+
+      <div id="status-message" class="status-message" role="status" aria-live="polite">
+        Elige un algoritmo y pulsa «Ejecutar Animación».
+      </div>
+
+      <div class="playback-controls">
+        <label for="speed-control">Velocidad <span id="speed-value">520 ms</span></label>
+        <input id="speed-control" type="range" min="120" max="1000" step="40" value="520" />
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

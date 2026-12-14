@@ -625,6 +625,20 @@ function actualizarBotonTema() {
 	const modoClaroActivo = document.body.classList.contains('light-mode');
 	botonTema.setAttribute('aria-pressed', String(modoClaroActivo));
 	botonTema.setAttribute('aria-label', modoClaroActivo ? 'Cambiar a modo oscuro' : 'Cambiar a modo claro');
+
+	const simulador = document.querySelector('.algorithm-embed iframe');
+	if (!simulador) return;
+
+	try {
+		simulador.contentDocument?.body?.classList.toggle('light-mode', modoClaroActivo);
+	} catch (error) {
+		console.debug('Se usará postMessage para sincronizar el simulador.', error);
+	}
+
+	simulador.contentWindow?.postMessage({
+		type: 'theme-change',
+		theme: modoClaroActivo ? 'light' : 'dark'
+	}, '*');
 }
 
 actualizarBotonTema();
@@ -636,6 +650,53 @@ botonTema.addEventListener('click', () => {
 		console.error('No se pudo guardar la preferencia del tema.', error);
 	}
 	actualizarBotonTema();
+});
+
+document.querySelector('.algorithm-embed iframe')?.addEventListener('load', actualizarBotonTema);
+
+const decoracionSusuwatari = document.querySelector('.susuwatari-decoration');
+const spritesSusuwatari = decoracionSusuwatari?.querySelectorAll('.susuwatari') ?? [];
+let temporizadorQuietud = null;
+let temporizadorClic = null;
+
+function atenuarDecoracion() {
+	if (!decoracionSusuwatari) return;
+	decoracionSusuwatari.classList.add('is-quiet');
+	clearTimeout(temporizadorQuietud);
+	temporizadorQuietud = setTimeout(() => {
+		decoracionSusuwatari.classList.remove('is-quiet');
+	}, 650);
+}
+
+function actualizarHoverDecoracion(evento) {
+	if (!decoracionSusuwatari || evento.pointerType === 'touch') return;
+
+	const sobreSprite = Array.from(spritesSusuwatari).some((sprite) => {
+		const limites = sprite.getBoundingClientRect();
+		return evento.clientX >= limites.left
+			&& evento.clientX <= limites.right
+			&& evento.clientY >= limites.top
+			&& evento.clientY <= limites.bottom;
+	});
+
+	decoracionSusuwatari.classList.toggle('is-hovered', sobreSprite);
+}
+
+window.addEventListener('scroll', atenuarDecoracion, { passive: true });
+document.addEventListener('input', atenuarDecoracion);
+document.addEventListener('pointermove', actualizarHoverDecoracion, { passive: true });
+document.addEventListener('pointerleave', () => {
+	decoracionSusuwatari?.classList.remove('is-hovered');
+});
+document.addEventListener('click', () => {
+	if (!decoracionSusuwatari) return;
+	decoracionSusuwatari.classList.remove('is-clicking');
+	void decoracionSusuwatari.offsetWidth;
+	decoracionSusuwatari.classList.add('is-clicking');
+	clearTimeout(temporizadorClic);
+	temporizadorClic = setTimeout(() => {
+		decoracionSusuwatari.classList.remove('is-clicking');
+	}, 500);
 });
 
 function obtenerNombre(ruta) {
