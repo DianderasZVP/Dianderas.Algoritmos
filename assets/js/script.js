@@ -584,11 +584,6 @@ const infografiasPorSemana = {
 		{
 			titulo: 'Actividad 4 — Ordenamiento y burbuja optimizada',
 			zip: 'Documents/zips/s 16/4_Ordenamiento_ascendente_descendente_y_burbuja_optimizada.zip',
-			imagenes: []
-		},
-		{
-			titulo: 'Simulador de burbuja',
-			zip: 'Documents/zips/s 16/BurbujaSimulador.zip',
 			imagenes: [
 				'Documents/infografias/UNIDAD_4/Semana_16/infografia_burbuja.png'
 			]
@@ -627,20 +622,6 @@ function actualizarBotonTema() {
 	const modoClaroActivo = document.body.classList.contains('light-mode');
 	botonTema.setAttribute('aria-pressed', String(modoClaroActivo));
 	botonTema.setAttribute('aria-label', modoClaroActivo ? 'Cambiar a modo oscuro' : 'Cambiar a modo claro');
-
-	const simulador = document.querySelector('.algorithm-embed iframe');
-	if (!simulador) return;
-
-	try {
-		simulador.contentDocument?.body?.classList.toggle('light-mode', modoClaroActivo);
-	} catch (error) {
-		console.debug('Se usará postMessage para sincronizar el simulador.', error);
-	}
-
-	simulador.contentWindow?.postMessage({
-		type: 'theme-change',
-		theme: modoClaroActivo ? 'light' : 'dark'
-	}, '*');
 }
 
 actualizarBotonTema();
@@ -653,8 +634,6 @@ botonTema.addEventListener('click', () => {
 	}
 	actualizarBotonTema();
 });
-
-document.querySelector('.algorithm-embed iframe')?.addEventListener('load', actualizarBotonTema);
 
 const decoracionSusuwatari = document.querySelector('.susuwatari-decoration');
 const spritesSusuwatari = decoracionSusuwatari?.querySelectorAll('.susuwatari') ?? [];

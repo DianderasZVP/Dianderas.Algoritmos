@@ -17,6 +17,7 @@
 *.ear
 *.zip
 !Zips/*.zip
+!Documents/zips/s 16/*.zip
 *.tar.gz
 *.rar
 
