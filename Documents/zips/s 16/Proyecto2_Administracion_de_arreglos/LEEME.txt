@@ -1,0 +1,6 @@
+PROYECTO 2: ADMINISTRACIÓN Y MODIFICACIÓN DE NOTAS
+
+Proyecto separado de Semana15_Ordenamiento.
+Estructura: Modelo de capas DAO, Controlador y Vista (paquetes DAO, Controlador y Vista).
+Clase principal: Vista.Principal.
+Puede abrirse como proyecto Java en NetBeans o compilarse con Ant usando build.xml.

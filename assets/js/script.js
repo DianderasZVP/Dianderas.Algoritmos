@@ -499,60 +499,35 @@ const infografiasPorSemana = {
 				'Documents/infografias/UNIDAD_4/Semana_15/P1-D2_consultarAlternativas.png',
 				'Documents/infografias/UNIDAD_4/Semana_15/P1-D3_calcularDistanciaRuta.png'
 			]
-		}
-	],
-	semana_16: [
-		{
-			titulo: 'Actividad 1',
-			imagenes: [
-				'Documents/infografias/UNIDAD_4/Semana_16/P1-A1_registrarCiudad.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P1-A2_buscarCiudad.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P1-A3_modificarCiudad.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P1-A4_eliminarCiudad.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P1-A5_mostrarCiudades.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P1-B1_registrarConexion.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P1-B2_establecerDistancia.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P1-B3_modificarDistancia.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P1-B4_eliminarCarretera.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P1-B5_consultarCiudadesConectadas.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P1-C1_mostrarGrafo.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P1-C2_consultarGrado.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P1-C3_identificarCiudadesAisladas.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P1-C4_existeConexionDirecta.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P1-C5_mostrarConexiones.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P1-C6_recorridoBFS.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P1-C6_recorridoDFS.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P1-D1_consultarRutas.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P1-D2_consultarAlternativas.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P1-D3_calcularDistanciaRuta.png'
-			]
 		},
 		{
 			titulo: 'Actividad 2',
 			imagenes: [
-				'Documents/infografias/UNIDAD_4/Semana_16/P2-A1 Registrar estudiantes.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P2-A2 Buscar estudiantes.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P2-A3 Modificar estudiantes.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P2-A4 Eliminar estudiantes.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P2-A5 Mostrar listado de estudiantes.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P2-B1 Registrar relaciones.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P2-B2 Eliminar relaciones.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P2-B3 Consultar compañeros de estudio.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P2-B4 Consultar relaciones compartidas.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P2-B5 Evitar relaciones duplicadas.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P2-C1 Calcular grado de cada estudiante.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P2-C2 Hallar mayor cantidad de conexiones.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P2-C3 Identificar estudiantes aislados.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P2-C4 Identificar compañeros en común.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P2-C5 Identificar grupos conectados.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P2-C6 Verificar ruta entre dos estudiantes.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P2-C7 Recorrer con BFS y DFS.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P2-D1 Recomendar por compañeros en común.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P2-D2 Mostrar estudiantes sin conexiones.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P2-D3 Proponer grupos de colaboración.png',
-				'Documents/infografias/UNIDAD_4/Semana_16/P2-D4 Justificar cada recomendación.png'
+				'Documents/infografias/UNIDAD_4/Semana_15/P2-A1 Registrar estudiantes.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P2-A2 Buscar estudiantes.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P2-A3 Modificar estudiantes.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P2-A4 Eliminar estudiantes.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P2-A5 Mostrar listado de estudiantes.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P2-B1 Registrar relaciones.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P2-B2 Eliminar relaciones.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P2-B3 Consultar compañeros de estudio.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P2-B4 Consultar relaciones compartidas.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P2-B5 Evitar relaciones duplicadas.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P2-C1 Calcular grado de cada estudiante.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P2-C2 Hallar mayor cantidad de conexiones.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P2-C3 Identificar estudiantes aislados.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P2-C4 Identificar compañeros en común.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P2-C5 Identificar grupos conectados.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P2-C6 Verificar ruta entre dos estudiantes.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P2-C7 Recorrer con BFS y DFS.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P2-D1 Recomendar por compañeros en común.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P2-D2 Mostrar estudiantes sin conexiones.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P2-D3 Proponer grupos de colaboración.png',
+				'Documents/infografias/UNIDAD_4/Semana_15/P2-D4 Justificar cada recomendación.png'
 			]
-		},
+		}
+	],
+	semana_16: [
 		{
 			titulo: 'Actividad 3',
 			imagenes: [
@@ -589,6 +564,33 @@ const infografiasPorSemana = {
 				'Documents/infografias/UNIDAD_4/Semana_16/3.31 Comparar costos entre alternativas.png',
 				'Documents/infografias/UNIDAD_4/Semana_16/3.32 Identificar instalaciones estratégicas.png',
 				'Documents/infografias/UNIDAD_4/Semana_16/3.33 Generar reportes de rutas y conexiones.png'
+			]
+		},
+		{
+			titulo: 'Actividad 1 — Registro de calificaciones',
+			zip: 'Documents/zips/s 16/1_Registro_de_calificaciones.zip',
+			imagenes: []
+		},
+		{
+			titulo: 'Actividad 2 — Administración y modificación de arreglos',
+			zip: 'Documents/zips/s 16/2_Administracion_y_modificacion_de_arreglos.zip',
+			imagenes: []
+		},
+		{
+			titulo: 'Actividad 3 — Comparación e intercambio',
+			zip: 'Documents/zips/s 16/3_Comparacion_e_intercambio.zip',
+			imagenes: []
+		},
+		{
+			titulo: 'Actividad 4 — Ordenamiento y burbuja optimizada',
+			zip: 'Documents/zips/s 16/4_Ordenamiento_ascendente_descendente_y_burbuja_optimizada.zip',
+			imagenes: []
+		},
+		{
+			titulo: 'Simulador de burbuja',
+			zip: 'Documents/zips/s 16/BurbujaSimulador.zip',
+			imagenes: [
+				'Documents/infografias/UNIDAD_4/Semana_16/infografia_burbuja.png'
 			]
 		}
 	]
